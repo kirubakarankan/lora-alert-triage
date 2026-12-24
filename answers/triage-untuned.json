@@ -1,0 +1,610 @@
+{
+ "NVIDIA GPU fatal XID error": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"infrastructure\"}",
+  "seconds": 0.194
+ },
+ "Cluster Autoscaler cluster not safe to autoscale": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.248
+ },
+ "Consul has no raft leader": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.284
+ },
+ "eBPF exporter program not attached": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 0.351
+ },
+ "Ceph OSD full": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 0.342
+ },
+ "NVIDIA GPU PCIe replays": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"infrastructure\"}",
+  "seconds": 0.335
+ },
+ "Spark executor high disk spill": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"data-pipeline\"}",
+  "seconds": 0.347
+ },
+ "Elasticsearch disk out of space": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"database\"}",
+  "seconds": 0.287
+ },
+ "Spark executor high task failure rate": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"data-pipeline\"}",
+  "seconds": 0.413
+ },
+ "OpenEBS LVM volume group capacity high": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.287
+ },
+ "HAProxy high HTTP 4xx error rate backend": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 0.32
+ },
+ "Blackbox configuration reload failure": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"network\"}",
+  "seconds": 0.291
+ },
+ "SMART device interface speed below maximum": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"network\"}",
+  "seconds": 0.323
+ },
+ "vLLM high time to first token": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 0.315
+ },
+ "SMART device temperature over trip value": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.279
+ },
+ "Solr high JVM heap usage": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"application\"}",
+  "seconds": 0.312
+ },
+ "PHP-FPM busy process ratio high": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 0.308
+ },
+ "Zookeeper missing leader": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.275
+ },
+ "HAProxy dropping logs": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"network\"}",
+  "seconds": 0.311
+ },
+ "Elasticsearch High Query Latency": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"database\"}",
+  "seconds": 0.311
+ },
+ "NVIDIA DCGM exporter job missing": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.306
+ },
+ "Jaeger query service high error rate": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 0.329
+ },
+ "PHP-FPM slow requests ratio": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 0.31
+ },
+ "Nats too many errors": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 0.308
+ },
+ "Nats high number of connections": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 0.281
+ },
+ "Loki request errors": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"observability\"}",
+  "seconds": 0.308
+ },
+ "Spark worker cores exhausted": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"data-pipeline\"}",
+  "seconds": 0.327
+ },
+ "eBPF exporter no enabled configs": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 0.332
+ },
+ "Consul exporter query failure": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"platform\"}",
+  "seconds": 0.322
+ },
+ "APC UPS low battery voltage": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"infrastructure\"}",
+  "seconds": 0.335
+ },
+ "Apache down": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"application\"}",
+  "seconds": 0.407
+ },
+ "Solr query errors": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"database\"}",
+  "seconds": 0.285
+ },
+ "Ceph OSD down (>= 10%)": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 0.339
+ },
+ "Elasticsearch initializing shards too long": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"database\"}",
+  "seconds": 0.317
+ },
+ "vLLM requests preempted": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"application\"}",
+  "seconds": 0.335
+ },
+ "OpenTelemetry Collector flapping": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"observability\"}",
+  "seconds": 0.329
+ },
+ "Consul missing master node": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.273
+ },
+ "NVIDIA GPU thermal throttling": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"infrastructure\"}",
+  "seconds": 0.329
+ },
+ "Ceph monitor clock skew": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.279
+ },
+ "Solr blocked or deadlocked JVM threads": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"application\"}",
+  "seconds": 0.311
+ },
+ "OpenTelemetry Collector receiver refused metric points": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 0.324
+ },
+ "Blackbox slow probe": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 0.276
+ },
+ "Blackbox SSL certificate expired": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"network\"}",
+  "seconds": 0.283
+ },
+ "Elasticsearch High Query Rate": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"database\"}",
+  "seconds": 0.283
+ },
+ "Loki compactor not running compaction": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 0.334
+ },
+ "Cluster Autoscaler main loop stalled": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.309
+ },
+ "Ceph PG inconsistent": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.279
+ },
+ "Ceph OSD near full": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 0.285
+ },
+ "OpenEBS used pool capacity": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.283
+ },
+ "Consul exporter query flapping": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"observability\"}",
+  "seconds": 0.332
+ },
+ "NVIDIA GPU uncorrectable memory errors": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"infrastructure\"}",
+  "seconds": 0.329
+ },
+ "Jaeger query service slow responses": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"observability\"}",
+  "seconds": 0.326
+ },
+ "HAProxy high HTTP 5xx error rate backend": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"network\"}",
+  "seconds": 0.314
+ },
+ "Elasticsearch Healthy Nodes": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"database\"}",
+  "seconds": 0.273
+ },
+ "Elasticsearch High Indexing Latency": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"database\"}",
+  "seconds": 0.312
+ },
+ "GitLab Puma no available pool capacity": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 0.309
+ },
+ "Meilisearch http response time": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 0.306
+ },
+ "Solr disk space low": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.308
+ },
+ "Nats high routes count": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 0.278
+ },
+ "PHP-FPM down": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"application\"}",
+  "seconds": 0.281
+ },
+ "Python GC objects uncollectable": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.281
+ },
+ "GitLab Sidekiq high queue latency": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"data-pipeline\"}",
+  "seconds": 0.349
+ },
+ "Jaeger agent HTTP server errors": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"observability\"}",
+  "seconds": 0.297
+ },
+ "Nats leaf node connection issue": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"network\"}",
+  "seconds": 0.281
+ },
+ "Spark worker memory exhausted": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"data-pipeline\"}",
+  "seconds": 0.319
+ },
+ "GitLab Gitaly resource exhausted": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.312
+ },
+ "APC UPS Battery nearly empty": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"infrastructure\"}",
+  "seconds": 0.296
+ },
+ "Ceph OSD reweighted": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.284
+ },
+ "Zookeeper Not Ok": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.282
+ },
+ "Solr shard has no leader": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"database\"}",
+  "seconds": 0.313
+ },
+ "Python GC generation 2 collections high": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.305
+ },
+ "vLLM request errors": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"application\"}",
+  "seconds": 0.306
+ },
+ "Spark no alive workers": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"data-pipeline\"}",
+  "seconds": 0.314
+ },
+ "Ceph PG not scrubbed": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.315
+ },
+ "PHP-FPM listen queue saturation": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 0.308
+ },
+ "Ceph pool backfill full": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.307
+ },
+ "Jaeger collector slow span persistence": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"observability\"}",
+  "seconds": 0.328
+ },
+ "Consul service healthcheck failed": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"platform\"}",
+  "seconds": 0.308
+ },
+ "SMART Wearout Indicator": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 0.282
+ },
+ "Jaeger sampling update failing": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 0.305
+ },
+ "OpenTelemetry Collector high memory usage": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"observability\"}",
+  "seconds": 0.301
+ },
+ "LiteLLM request latency p95 high": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 0.315
+ },
+ "Zookeeper Down": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.275
+ },
+ "Velero volume snapshot failed": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 0.314
+ },
+ "HAProxy HTTP slowing down": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 0.311
+ },
+ "Solr shard has no active replica": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"database\"}",
+  "seconds": 0.308
+ },
+ "Nats high number of subscriptions": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 0.276
+ },
+ "HAProxy server connection errors": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 0.311
+ },
+ "Velero restore failed": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"platform\"}",
+  "seconds": 0.279
+ },
+ "Python file descriptors exhaustion": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"application\"}",
+  "seconds": 0.282
+ },
+ "Blackbox probe HTTP failure": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"network\"}",
+  "seconds": 0.894
+ },
+ "GitLab Sidekiq queue not draining": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"data-pipeline\"}",
+  "seconds": 1.639
+ },
+ "Apache workers load": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 0.84
+ },
+ "LiteLLM proxy failed requests rate high": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 0.996
+ },
+ "GitLab CI runner authentication failures": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 1.099
+ },
+ "GitLab high HTTP error rate": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"network\"}",
+  "seconds": 0.907
+ },
+ "Cluster Autoscaler errors": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 0.944
+ },
+ "PHP-FPM flapping": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 0.899
+ },
+ "GitLab CI pipeline failures increasing": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"platform\"}",
+  "seconds": 0.768
+ },
+ "Cluster Autoscaler node count near maximum (> 80%)": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"platform\"}",
+  "seconds": 0.939
+ },
+ "NVIDIA DCGM exporter up but no GPU metrics": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"platform\"}",
+  "seconds": 1.065
+ },
+ "vLLM high abort ratio": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"application\"}",
+  "seconds": 1.15
+ },
+ "Velero CSI snapshot failed": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 2.73
+ },
+ "Velero no recent successful backup": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 1.545
+ },
+ "vLLM requests queueing": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"application\"}",
+  "seconds": 1.186
+ },
+ "Solr update errors": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"database\"}",
+  "seconds": 0.962
+ },
+ "GitLab database connection pool waiting": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"database\"}",
+  "seconds": 1.109
+ },
+ "Blackbox probe slow ping": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 1.011
+ },
+ "HAProxy frontend security blocked requests (v1)": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"network\"}",
+  "seconds": 0.799
+ },
+ "Spark executor high GC time": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 1.029
+ },
+ "Spark too many waiting apps": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"data-pipeline\"}",
+  "seconds": 0.931
+ },
+ "Spark executor all tasks failing": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"data-pipeline\"}",
+  "seconds": 1.184
+ },
+ "Apache flapping": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 1.657
+ },
+ "Nats server flapping": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 1.036
+ },
+ "Velero repository maintenance failed": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 0.935
+ },
+ "OpenTelemetry Collector exporter failed spans": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 1.007
+ },
+ "Jaeger Cassandra writes failing": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 1.185
+ },
+ "SMART media errors": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 1.124
+ },
+ "Blackbox probe slow HTTP": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 1.074
+ },
+ "Nats high memory usage": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 1.009
+ },
+ "HAProxy high HTTP 5xx error rate server": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"network\"}",
+  "seconds": 1.134
+ },
+ "PHP-FPM max-children reached": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 1.108
+ },
+ "Apache response time too high": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 1.227
+ },
+ "Consul agent unhealthy": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 1.123
+ },
+ "SMART status": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 1.034
+ },
+ "eBPF exporter decoder errors": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 1.131
+ },
+ "Jaeger agent spans dropped": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 1.001
+ },
+ "OpenTelemetry Collector down": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 1.159
+ },
+ "Python GC collections high": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"application\"}",
+  "seconds": 1.239
+ },
+ "Loki process too many restarts": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 1.142
+ },
+ "OpenTelemetry Collector exporter failed log records": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 1.162
+ },
+ "Blackbox SSL certificate will expire very soon": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 0.885
+ },
+ "Solr replication errors": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"database\"}",
+  "seconds": 1.039
+ },
+ "OpenTelemetry Collector exporter enqueue failed log records": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 1.26
+ },
+ "Python virtual memory high": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"application\"}",
+  "seconds": 1.174
+ },
+ "NVIDIA GPU row remapping failed": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"platform\"}",
+  "seconds": 1.234
+ },
+ "Blackbox SSL certificate will expire soon": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 0.906
+ },
+ "Elasticsearch relocating shards too long": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"database\"}",
+  "seconds": 0.84
+ },
+ "Jaeger Cassandra reads failing": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 0.987
+ },
+ "Nats high CPU usage": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"network\"}",
+  "seconds": 1.117
+ },
+ "SQL Server down": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"database\"}",
+  "seconds": 1.115
+ },
+ "NVIDIA GPU high temperature": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"infrastructure\"}",
+  "seconds": 1.322
+ },
+ "OpenTelemetry Collector OTLP receiver errors": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"observability\"}",
+  "seconds": 1.13
+ },
+ "Cluster Autoscaler node group unhealthy": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"platform\"}",
+  "seconds": 0.963
+ },
+ "Velero backup storage location unavailable": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 0.903
+ },
+ "SMART device temperature nearing trip value": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.916
+ },
+ "Velero backup failed": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 1.065
+ },
+ "Elasticsearch High Thread Pool Rejection Ratio": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"database\"}",
+  "seconds": 1.283
+ },
+ "OpenEBS LVM volume group missing physical volume": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"storage\"}",
+  "seconds": 1.266
+ },
+ "Meilisearch index is empty": {
+  "answer": "{\"severity\": \"critical\", \"area\": \"data-pipeline\"}",
+  "seconds": 0.853
+ },
+ "vLLM KV cache almost full (> 90%)": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.327
+ },
+ "OpenEBS LVM thin pool capacity high": {
+  "answer": "{\"severity\": \"warning\", \"area\": \"storage\"}",
+  "seconds": 0.273
+ }
+}
