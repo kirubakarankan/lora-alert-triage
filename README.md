@@ -22,13 +22,13 @@ triage:  {"severity": "warning", "area": "platform"}
 action:  TICKET, nobody is woken up
 ```
 
-Many on-call engineers would want a page for the second one. The public rules this model learned from call it a warning, so the model does too. Fine-tuning copies the opinion in your labels.
+Many on-call engineers would want a page for the second one. The public rules this model learned from call it a warning, so the model does too.
 
 ## Why it matters
 
-Triage is the first minute of every incident: how bad is it, and whose is it? A missed critical is an outage that nobody looks at. A false alarm wakes somebody up for nothing, and after enough of them people stop reading the pages.
+Every incident starts with two questions: how bad is it, and whose is it? If a critical is missed, nobody looks at the outage. A false alarm wakes somebody up for nothing, and after enough of them people stop reading the pages.
 
-Keyword rules are the usual answer, and they are hard to beat on severity. Before paying for a model, measure it against them.
+Keyword rules are the usual answer, so I measured the model against them. They are hard to beat on severity.
 
 ## How it works
 
@@ -106,7 +106,7 @@ ollama create triage -f Modelfile
 - **Near-copies of test alerts are removed from training,** even where that costs points.
 - **The model does not decide who is woken up.** Service tiers are facts in a database, so code applies them.
 - **The base model was measured first.** Without that number, 85 of 152 would look like the work of fine-tuning alone.
-- **The same compression and prompt for both models.** A first comparison with Ollama's own, smaller `qwen3:1.7b` file made the gain on area look real. It was not.
+- **The same compression and prompt for both models.** A first comparison with Ollama's own, smaller `qwen3:1.7b` file made the gain on area look real. In the fair one it could be chance.
 - **The best epoch was chosen on validation loss.** It was the first of four; after that the model was memorising.
 
 ## Tests and evals
@@ -127,7 +127,7 @@ CI cannot run the model. After a new training run somebody has to run `evaluate.
 
 ## Where it fits in SRE Copilot
 
-The last of six projects, and the first step when an alert fires.
+This is the last of six projects, and it runs first when an alert fires.
 
 1. [sre-hybrid-rag](https://github.com/kirubakarankan/sre-hybrid-rag): finds the right runbook
 2. [llm-semantic-cache](https://github.com/kirubakarankan/llm-semantic-cache): answers repeated questions from a cache
