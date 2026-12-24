@@ -1,0 +1,33 @@
+{
+  "infrastructure": [
+    "Host and hardware", "S.M.A.R.T Device Monitoring", "IPMI", "NVIDIA GPU", "Docker containers",
+    "Windows Server", "VMware", "Proxmox VE", "Netdata", "eBPF", "Process Exporter", "Systemd",
+    "AWS CloudWatch", "Google Cloud Stackdriver", "DigitalOcean", "Azure", "APC UPS"
+  ],
+  "database": [
+    "MySQL", "PostgreSQL", "SQL Server", "Oracle Database", "Patroni", "PGBouncer", "CloudNativePG",
+    "Redis", "Memcached", "MongoDB", "Elasticsearch", "OpenSearch", "Meilisearch", "Cassandra",
+    "Clickhouse", "CouchDB", "Solr"
+  ],
+  "data-pipeline": [
+    "RabbitMQ", "Zookeeper", "Kafka", "Pulsar", "Nats", "Apache Flink", "Apache Spark", "Hadoop"
+  ],
+  "network": [
+    "Blackbox", "Nginx", "Apache", "HaProxy", "Traefik", "Caddy", "Envoy", "Linkerd", "Istio",
+    "SpeedTest", "Juniper", "CoreDNS", "Freeswitch", "sip-exporter", "Cloudflare", "SNMP", "Cilium",
+    "WireGuard"
+  ],
+  "platform": [
+    "Kubernetes", "Nomad", "Consul", "Etcd", "OpenStack", "Cluster Autoscaler", "KEDA", "Karpenter",
+    "Jenkins", "ArgoCD", "FluxCD", "GitLab CI", "Spinnaker",
+    "SSL/TLS", "cert-manager", "Hashicorp Vault", "External Secrets Operator", "Kyverno", "Keycloak"
+  ],
+  "application": [
+    "PHP-FPM", "JVM", "Golang", "Ruby", "Python", "Sidekiq", "Graph Node", "LiteLLM", "vLLM"
+  ],
+  "storage": ["Ceph", "ZFS", "OpenEBS", "Longhorn", "Minio", "Velero"],
+  "observability": [
+    "Prometheus self-monitoring", "Thanos", "Loki", "Promtail", "Cortex", "Grafana Tempo",
+    "Grafana Mimir", "Grafana Alloy", "OpenTelemetry Collector", "Jaeger"
+  ]
+}

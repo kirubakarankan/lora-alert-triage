@@ -1,0 +1,505 @@
+{
+ "NVIDIA GPU fatal XID error": {
+  "blind": "critical"
+ },
+ "Cluster Autoscaler cluster not safe to autoscale": {
+  "blind": "critical"
+ },
+ "Consul has no raft leader": {
+  "blind": "critical"
+ },
+ "eBPF exporter program not attached": {
+  "blind": "warning"
+ },
+ "Ceph OSD full": {
+  "blind": "critical"
+ },
+ "NVIDIA GPU PCIe replays": {
+  "blind": "warning"
+ },
+ "Spark executor high disk spill": {
+  "blind": "warning"
+ },
+ "Elasticsearch disk out of space": {
+  "blind": "critical"
+ },
+ "Spark executor high task failure rate": {
+  "blind": "warning"
+ },
+ "OpenEBS LVM volume group capacity high": {
+  "blind": "warning"
+ },
+ "HAProxy high HTTP 4xx error rate backend": {
+  "blind": "warning",
+  "final": "critical"
+ },
+ "Blackbox configuration reload failure": {
+  "blind": "warning"
+ },
+ "SMART device interface speed below maximum": {
+  "blind": "warning"
+ },
+ "vLLM high time to first token": {
+  "blind": "warning"
+ },
+ "SMART device temperature over trip value": {
+  "blind": "critical"
+ },
+ "Solr high JVM heap usage": {
+  "blind": "warning"
+ },
+ "PHP-FPM busy process ratio high": {
+  "blind": "warning"
+ },
+ "Zookeeper missing leader": {
+  "blind": "critical"
+ },
+ "HAProxy dropping logs": {
+  "blind": "warning"
+ },
+ "Elasticsearch High Query Latency": {
+  "blind": "warning"
+ },
+ "NVIDIA DCGM exporter job missing": {
+  "blind": "warning",
+  "final": "critical"
+ },
+ "Jaeger query service high error rate": {
+  "blind": "warning"
+ },
+ "PHP-FPM slow requests ratio": {
+  "blind": "warning"
+ },
+ "Nats too many errors": {
+  "blind": "warning"
+ },
+ "Nats high number of connections": {
+  "blind": "warning"
+ },
+ "Loki request errors": {
+  "blind": "warning",
+  "final": "critical"
+ },
+ "Spark worker cores exhausted": {
+  "blind": "warning"
+ },
+ "eBPF exporter no enabled configs": {
+  "blind": "warning"
+ },
+ "Consul exporter query failure": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "APC UPS low battery voltage": {
+  "blind": "warning"
+ },
+ "Apache down": {
+  "blind": "critical"
+ },
+ "Solr query errors": {
+  "blind": "warning"
+ },
+ "Ceph OSD down (>= 10%)": {
+  "blind": "critical"
+ },
+ "Elasticsearch initializing shards too long": {
+  "blind": "warning"
+ },
+ "vLLM requests preempted": {
+  "blind": "warning"
+ },
+ "OpenTelemetry Collector flapping": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "Consul missing master node": {
+  "blind": "critical"
+ },
+ "NVIDIA GPU thermal throttling": {
+  "blind": "warning"
+ },
+ "Ceph monitor clock skew": {
+  "blind": "warning"
+ },
+ "Solr blocked or deadlocked JVM threads": {
+  "blind": "critical"
+ },
+ "OpenTelemetry Collector receiver refused metric points": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "Blackbox slow probe": {
+  "blind": "warning"
+ },
+ "Blackbox SSL certificate expired": {
+  "blind": "critical"
+ },
+ "Elasticsearch High Query Rate": {
+  "blind": "warning"
+ },
+ "Loki compactor not running compaction": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "Cluster Autoscaler main loop stalled": {
+  "blind": "critical"
+ },
+ "Ceph PG inconsistent": {
+  "blind": "warning"
+ },
+ "Ceph OSD near full": {
+  "blind": "critical",
+  "final": "warning",
+  "final_from": "source, not reviewed"
+ },
+ "OpenEBS used pool capacity": {
+  "blind": "warning"
+ },
+ "Consul exporter query flapping": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "NVIDIA GPU uncorrectable memory errors": {
+  "blind": "warning"
+ },
+ "Jaeger query service slow responses": {
+  "blind": "warning"
+ },
+ "HAProxy high HTTP 5xx error rate backend": {
+  "blind": "critical"
+ },
+ "Elasticsearch Healthy Nodes": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "Elasticsearch High Indexing Latency": {
+  "blind": "warning"
+ },
+ "GitLab Puma no available pool capacity": {
+  "blind": "critical"
+ },
+ "Meilisearch http response time": {
+  "blind": "warning"
+ },
+ "Solr disk space low": {
+  "blind": "warning"
+ },
+ "Nats high routes count": {
+  "blind": "warning"
+ },
+ "PHP-FPM down": {
+  "blind": "critical"
+ },
+ "Python GC objects uncollectable": {
+  "blind": "warning"
+ },
+ "GitLab Sidekiq high queue latency": {
+  "blind": "warning"
+ },
+ "Jaeger agent HTTP server errors": {
+  "blind": "warning"
+ },
+ "Nats leaf node connection issue": {
+  "blind": "warning"
+ },
+ "Spark worker memory exhausted": {
+  "blind": "warning"
+ },
+ "GitLab Gitaly resource exhausted": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "APC UPS Battery nearly empty": {
+  "blind": "critical"
+ },
+ "Ceph OSD reweighted": {
+  "blind": "warning"
+ },
+ "Zookeeper Not Ok": {
+  "blind": "critical",
+  "final": "warning",
+  "final_from": "source, not reviewed"
+ },
+ "Solr shard has no leader": {
+  "blind": "critical"
+ },
+ "Python GC generation 2 collections high": {
+  "blind": "warning"
+ },
+ "vLLM request errors": {
+  "blind": "critical",
+  "final": "warning",
+  "final_from": "source, not reviewed"
+ },
+ "Spark no alive workers": {
+  "blind": "critical"
+ },
+ "Ceph PG not scrubbed": {
+  "blind": "warning"
+ },
+ "PHP-FPM listen queue saturation": {
+  "blind": "warning"
+ },
+ "Ceph pool backfill full": {
+  "blind": "warning"
+ },
+ "Jaeger collector slow span persistence": {
+  "blind": "warning"
+ },
+ "Consul service healthcheck failed": {
+  "blind": "critical"
+ },
+ "SMART Wearout Indicator": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "Jaeger sampling update failing": {
+  "blind": "warning"
+ },
+ "OpenTelemetry Collector high memory usage": {
+  "blind": "warning"
+ },
+ "LiteLLM request latency p95 high": {
+  "blind": "warning"
+ },
+ "Zookeeper Down": {
+  "blind": "critical"
+ },
+ "Velero volume snapshot failed": {
+  "blind": "warning"
+ },
+ "HAProxy HTTP slowing down": {
+  "blind": "warning"
+ },
+ "Solr shard has no active replica": {
+  "blind": "critical"
+ },
+ "Nats high number of subscriptions": {
+  "blind": "warning"
+ },
+ "HAProxy server connection errors": {
+  "blind": "critical"
+ },
+ "Velero restore failed": {
+  "blind": "warning"
+ },
+ "Python file descriptors exhaustion": {
+  "blind": "warning"
+ },
+ "Blackbox probe HTTP failure": {
+  "blind": "critical"
+ },
+ "GitLab Sidekiq queue not draining": {
+  "blind": "warning"
+ },
+ "Apache workers load": {
+  "blind": "warning"
+ },
+ "LiteLLM proxy failed requests rate high": {
+  "blind": "critical",
+  "final": "warning",
+  "final_from": "source, not reviewed"
+ },
+ "GitLab CI runner authentication failures": {
+  "blind": "warning"
+ },
+ "GitLab high HTTP error rate": {
+  "blind": "critical"
+ },
+ "Cluster Autoscaler errors": {
+  "blind": "warning"
+ },
+ "PHP-FPM flapping": {
+  "blind": "critical"
+ },
+ "GitLab CI pipeline failures increasing": {
+  "blind": "warning"
+ },
+ "Cluster Autoscaler node count near maximum (> 80%)": {
+  "blind": "warning"
+ },
+ "NVIDIA DCGM exporter up but no GPU metrics": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "vLLM high abort ratio": {
+  "blind": "warning"
+ },
+ "Velero CSI snapshot failed": {
+  "blind": "warning"
+ },
+ "Velero no recent successful backup": {
+  "blind": "warning"
+ },
+ "vLLM requests queueing": {
+  "blind": "warning"
+ },
+ "Solr update errors": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "GitLab database connection pool waiting": {
+  "blind": "warning"
+ },
+ "Blackbox probe slow ping": {
+  "blind": "warning"
+ },
+ "HAProxy frontend security blocked requests (v1)": {
+  "blind": "warning"
+ },
+ "Spark executor high GC time": {
+  "blind": "warning"
+ },
+ "Spark too many waiting apps": {
+  "blind": "warning"
+ },
+ "Spark executor all tasks failing": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "Apache flapping": {
+  "blind": "critical"
+ },
+ "Nats server flapping": {
+  "blind": "critical"
+ },
+ "Velero repository maintenance failed": {
+  "blind": "warning"
+ },
+ "OpenTelemetry Collector exporter failed spans": {
+  "blind": "warning"
+ },
+ "Jaeger Cassandra writes failing": {
+  "blind": "warning"
+ },
+ "SMART media errors": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "Blackbox probe slow HTTP": {
+  "blind": "warning"
+ },
+ "Nats high memory usage": {
+  "blind": "warning"
+ },
+ "HAProxy high HTTP 5xx error rate server": {
+  "blind": "critical"
+ },
+ "PHP-FPM max-children reached": {
+  "blind": "warning"
+ },
+ "Apache response time too high": {
+  "blind": "warning"
+ },
+ "Consul agent unhealthy": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "SMART status": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "eBPF exporter decoder errors": {
+  "blind": "warning"
+ },
+ "Jaeger agent spans dropped": {
+  "blind": "warning"
+ },
+ "OpenTelemetry Collector down": {
+  "blind": "critical"
+ },
+ "Python GC collections high": {
+  "blind": "warning"
+ },
+ "Loki process too many restarts": {
+  "blind": "warning"
+ },
+ "OpenTelemetry Collector exporter failed log records": {
+  "blind": "warning"
+ },
+ "Blackbox SSL certificate will expire very soon": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "Solr replication errors": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "OpenTelemetry Collector exporter enqueue failed log records": {
+  "blind": "warning"
+ },
+ "Python virtual memory high": {
+  "blind": "warning"
+ },
+ "NVIDIA GPU row remapping failed": {
+  "blind": "critical"
+ },
+ "Blackbox SSL certificate will expire soon": {
+  "blind": "warning"
+ },
+ "Elasticsearch relocating shards too long": {
+  "blind": "warning"
+ },
+ "Jaeger Cassandra reads failing": {
+  "blind": "warning"
+ },
+ "Nats high CPU usage": {
+  "blind": "warning"
+ },
+ "SQL Server down": {
+  "blind": "critical"
+ },
+ "NVIDIA GPU high temperature": {
+  "blind": "warning"
+ },
+ "OpenTelemetry Collector OTLP receiver errors": {
+  "blind": "critical"
+ },
+ "Cluster Autoscaler node group unhealthy": {
+  "blind": "warning"
+ },
+ "Velero backup storage location unavailable": {
+  "blind": "warning",
+  "final": "critical",
+  "final_from": "source, not reviewed"
+ },
+ "SMART device temperature nearing trip value": {
+  "blind": "warning"
+ },
+ "Velero backup failed": {
+  "blind": "warning"
+ },
+ "Elasticsearch High Thread Pool Rejection Ratio": {
+  "blind": "critical",
+  "final": "warning",
+  "final_from": "source, not reviewed"
+ },
+ "OpenEBS LVM volume group missing physical volume": {
+  "blind": "critical"
+ },
+ "Meilisearch index is empty": {
+  "blind": "warning"
+ },
+ "vLLM KV cache almost full (> 90%)": {
+  "blind": "warning"
+ },
+ "OpenEBS LVM thin pool capacity high": {
+  "blind": "warning"
+ }
+}

@@ -1,0 +1,1066 @@
+[
+ {
+  "name": "NVIDIA GPU fatal XID error",
+  "description": "GPU gpu-1 (modelName-1) on instance-1 reported XID <value>. 48, 94 and 95 are ECC errors, 74 is an NVLink error and 79 means the GPU fell off the bus. Drain the node, then reset or replace the GPU.",
+  "service": "NVIDIA GPU",
+  "area": "infrastructure",
+  "severity": "critical"
+ },
+ {
+  "name": "Cluster Autoscaler cluster not safe to autoscale",
+  "description": "Cluster Autoscaler considers the cluster unhealthy (too many unready nodes) and stopped scaling it.",
+  "service": "Cluster Autoscaler",
+  "area": "platform",
+  "severity": "critical"
+ },
+ {
+  "name": "Consul has no raft leader",
+  "description": "The Consul raft cluster has no elected leader (according to instance-1), meaning the cluster cannot process writes and is effectively unavailable.",
+  "service": "Consul",
+  "area": "platform",
+  "severity": "critical"
+ },
+ {
+  "name": "eBPF exporter program not attached",
+  "description": "eBPF program id-1 failed to attach. The program is not collecting data. (instance instance-1)",
+  "service": "eBPF",
+  "area": "infrastructure",
+  "severity": "warning"
+ },
+ {
+  "name": "Ceph OSD full",
+  "description": "One or more Ceph OSDs have reached the full ratio; writes to the affected pools are blocked until space is freed or OSDs are added.",
+  "service": "Ceph",
+  "area": "storage",
+  "severity": "critical"
+ },
+ {
+  "name": "NVIDIA GPU PCIe replays",
+  "description": "GPU gpu-1 (modelName-1) on instance-1 retries <value> PCIe transfers/s. This points to a degraded PCIe link (riser, slot or cable).",
+  "service": "NVIDIA GPU",
+  "area": "infrastructure",
+  "severity": "warning"
+ },
+ {
+  "name": "Spark executor high disk spill",
+  "description": "Spark executor executor_id-1 is spilling data to disk. Consider increasing executor memory.",
+  "service": "Apache Spark",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "Elasticsearch disk out of space",
+  "description": "The disk usage is over 90%",
+  "service": "Elasticsearch",
+  "area": "database",
+  "severity": "critical"
+ },
+ {
+  "name": "Spark executor high task failure rate",
+  "description": "Spark executor executor_id-1 has a task failure rate above 10%.",
+  "service": "Apache Spark",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "OpenEBS LVM volume group capacity high",
+  "description": "OpenEBS LVM LocalPV volume group instance-1 is using more than 90% of its capacity (<value>%). Free up space or expand the volume group to avoid provisioning failures.",
+  "service": "OpenEBS",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "HAProxy high HTTP 4xx error rate backend",
+  "description": "Too many HTTP requests with status 4xx (> 5%) on backend proxy-1",
+  "service": "HaProxy",
+  "area": "network",
+  "severity": "critical"
+ },
+ {
+  "name": "Blackbox configuration reload failure",
+  "description": "Blackbox configuration reload failure",
+  "service": "Blackbox",
+  "area": "network",
+  "severity": "warning"
+ },
+ {
+  "name": "SMART device interface speed below maximum",
+  "description": "Device interface on instance-1 drive device-1 is linked below its negotiated max speed, which may indicate a failing cable, connector, or backplane.",
+  "service": "S.M.A.R.T Device Monitoring",
+  "area": "infrastructure",
+  "severity": "warning"
+ },
+ {
+  "name": "vLLM high time to first token",
+  "description": "Time to first token p95 for model_name-1 on instance-1 is <value>.",
+  "service": "vLLM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "SMART device temperature over trip value",
+  "description": "Device temperature over trip value on instance-1 drive device-1",
+  "service": "S.M.A.R.T Device Monitoring",
+  "area": "infrastructure",
+  "severity": "critical"
+ },
+ {
+  "name": "Solr high JVM heap usage",
+  "description": "Solr node base_url-1 is using more than 90% of its JVM heap, which can lead to node instability, stop-the-world GC pauses, or OutOfMemory crashes.",
+  "service": "Solr",
+  "area": "database",
+  "severity": "warning"
+ },
+ {
+  "name": "PHP-FPM busy process ratio high",
+  "description": "<value>% of PHP-FPM processes are active (busy) on instance-1, the pool is approaching its max_children capacity.",
+  "service": "PHP-FPM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "Zookeeper missing leader",
+  "description": "Zookeeper cluster has no node marked as leader",
+  "service": "Zookeeper",
+  "area": "data-pipeline",
+  "severity": "critical"
+ },
+ {
+  "name": "HAProxy dropping logs",
+  "description": "HAProxy instance-1 is dropping log messages, which usually indicates the syslog/logging backend cannot keep up or is unreachable.",
+  "service": "HaProxy",
+  "area": "network",
+  "severity": "warning"
+ },
+ {
+  "name": "Elasticsearch High Query Latency",
+  "description": "The query latency on Elasticsearch cluster is higher than the threshold (current value: <value>s).",
+  "service": "Elasticsearch",
+  "area": "database",
+  "severity": "warning"
+ },
+ {
+  "name": "NVIDIA DCGM exporter job missing",
+  "description": "Prometheus has no dcgm-exporter target. The exporter DaemonSet or its scrape config may be gone, so no GPU telemetry is collected and the other GPU alerts cannot fire.",
+  "service": "NVIDIA GPU",
+  "area": "infrastructure",
+  "severity": "critical"
+ },
+ {
+  "name": "Jaeger query service high error rate",
+  "description": "Jaeger query service on instance-1 is returning <value>% HTTP 5xx errors.",
+  "service": "Jaeger",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "PHP-FPM slow requests ratio",
+  "description": "<value> of accepted connections on instance-1 exceed request_slowlog_timeout, indicating degraded PHP-FPM response times.",
+  "service": "PHP-FPM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "Nats too many errors",
+  "description": "NATS server has encountered <value> JetStream API errors in the last 5 minutes",
+  "service": "Nats",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "Nats high number of connections",
+  "description": "NATS server has more than 1000 active connections",
+  "service": "Nats",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "Loki request errors",
+  "description": "The job-1 and route-1 are experiencing <value>% errors.",
+  "service": "Loki",
+  "area": "observability",
+  "severity": "critical"
+ },
+ {
+  "name": "Spark worker cores exhausted",
+  "description": "Spark worker instance-1 has no free cores.",
+  "service": "Apache Spark",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "eBPF exporter no enabled configs",
+  "description": "eBPF exporter has no enabled configurations. No eBPF programs are being run.",
+  "service": "eBPF",
+  "area": "infrastructure",
+  "severity": "warning"
+ },
+ {
+  "name": "Consul exporter query failure",
+  "description": "The consul_exporter's last query against the local Consul agent failed, meaning the exported Consul metrics on instance-1 are stale or missing even though the exporter itself is still being scraped successfully.",
+  "service": "Consul",
+  "area": "platform",
+  "severity": "critical"
+ },
+ {
+  "name": "APC UPS low battery voltage",
+  "description": "Battery voltage is lower than nominal (< 95%)",
+  "service": "APC UPS",
+  "area": "infrastructure",
+  "severity": "warning"
+ },
+ {
+  "name": "Apache down",
+  "description": "Apache down",
+  "service": "Apache",
+  "area": "network",
+  "severity": "critical"
+ },
+ {
+  "name": "Solr query errors",
+  "description": "Solr has increased query errors in collection collection-1 for replica replica-1 on base_url-1.",
+  "service": "Solr",
+  "area": "database",
+  "severity": "warning"
+ },
+ {
+  "name": "Ceph OSD down (>= 10%)",
+  "description": "<value>% of OSDs are down on the cluster, exceeding the safe threshold and putting data availability at risk.",
+  "service": "Ceph",
+  "area": "storage",
+  "severity": "critical"
+ },
+ {
+  "name": "Elasticsearch initializing shards too long",
+  "description": "Elasticsearch has been initializing shards for 15 min",
+  "service": "Elasticsearch",
+  "area": "database",
+  "severity": "warning"
+ },
+ {
+  "name": "vLLM requests preempted",
+  "description": "vLLM is preempting <value> requests/s for model_name-1 on instance-1. Preempted requests are recomputed because the KV cache ran out.",
+  "service": "vLLM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "OpenTelemetry Collector flapping",
+  "description": "OpenTelemetry Collector on instance-1 changed state <value> times in the last 10 minutes.",
+  "service": "OpenTelemetry Collector",
+  "area": "observability",
+  "severity": "critical"
+ },
+ {
+  "name": "Consul missing master node",
+  "description": "Numbers of consul raft peers should be 3, in order to preserve quorum.",
+  "service": "Consul",
+  "area": "platform",
+  "severity": "critical"
+ },
+ {
+  "name": "NVIDIA GPU thermal throttling",
+  "description": "GPU gpu-1 (modelName-1) on instance-1 ran below its application clocks because of temperature <value> of the time. Check cooling and airflow.",
+  "service": "NVIDIA GPU",
+  "area": "infrastructure",
+  "severity": "warning"
+ },
+ {
+  "name": "Ceph monitor clock skew",
+  "description": "Ceph monitor clock skew detected. Please check ntp and hardware clock settings",
+  "service": "Ceph",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "Solr blocked or deadlocked JVM threads",
+  "description": "Solr node base_url-1 has blocked or deadlocked JVM threads, indicating the JVM may be stuck and unable to serve requests.",
+  "service": "Solr",
+  "area": "database",
+  "severity": "critical"
+ },
+ {
+  "name": "OpenTelemetry Collector receiver refused metric points",
+  "description": "OpenTelemetry Collector is refusing <value>/s metric points on receiver-1.",
+  "service": "OpenTelemetry Collector",
+  "area": "observability",
+  "severity": "critical"
+ },
+ {
+  "name": "Blackbox slow probe",
+  "description": "Blackbox probe took more than 1s to complete",
+  "service": "Blackbox",
+  "area": "network",
+  "severity": "warning"
+ },
+ {
+  "name": "Blackbox SSL certificate expired",
+  "description": "SSL certificate has expired already",
+  "service": "Blackbox",
+  "area": "network",
+  "severity": "critical"
+ },
+ {
+  "name": "Elasticsearch High Query Rate",
+  "description": "The query rate on Elasticsearch cluster is higher than the threshold.",
+  "service": "Elasticsearch",
+  "area": "database",
+  "severity": "warning"
+ },
+ {
+  "name": "Loki compactor not running compaction",
+  "description": "The Loki compactor in namespace-1 has not completed a successful compaction in over 3 hours (or never since startup), leaving index growth unbounded and retention unenforced.",
+  "service": "Loki",
+  "area": "observability",
+  "severity": "critical"
+ },
+ {
+  "name": "Cluster Autoscaler main loop stalled",
+  "description": "The Cluster Autoscaler main loop has not run for <value>. No scale-up or scale-down happens while it is stuck.",
+  "service": "Cluster Autoscaler",
+  "area": "platform",
+  "severity": "critical"
+ },
+ {
+  "name": "Ceph PG inconsistent",
+  "description": "Some Ceph placement groups are inconsistent. Data is available but inconsistent across nodes.",
+  "service": "Ceph",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "Ceph OSD near full",
+  "description": "A Ceph OSD is dangerously full. Please add more disks.",
+  "service": "Ceph",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "OpenEBS used pool capacity",
+  "description": "OpenEBS Pool use more than 80% of his capacity",
+  "service": "OpenEBS",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "Consul exporter query flapping",
+  "description": "Consul exporter query on instance-1 changed state <value> times in the last 10 minutes.",
+  "service": "Consul",
+  "area": "platform",
+  "severity": "critical"
+ },
+ {
+  "name": "NVIDIA GPU uncorrectable memory errors",
+  "description": "GPU gpu-1 (modelName-1) on instance-1 remapped <value> memory rows after uncorrectable errors in the last hour. The remap takes effect after a GPU reset.",
+  "service": "NVIDIA GPU",
+  "area": "infrastructure",
+  "severity": "warning"
+ },
+ {
+  "name": "Jaeger query service slow responses",
+  "description": "Jaeger query service on instance-1 p99 response latency is <value>.",
+  "service": "Jaeger",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "HAProxy high HTTP 5xx error rate backend",
+  "description": "Too many HTTP requests with status 5xx (> 5%) on backend proxy-1",
+  "service": "HaProxy",
+  "area": "network",
+  "severity": "critical"
+ },
+ {
+  "name": "Elasticsearch Healthy Nodes",
+  "description": "Missing node in Elasticsearch cluster",
+  "service": "Elasticsearch",
+  "area": "database",
+  "severity": "critical"
+ },
+ {
+  "name": "Elasticsearch High Indexing Latency",
+  "description": "The indexing latency on Elasticsearch cluster is higher than the threshold (current value: <value>s).",
+  "service": "Elasticsearch",
+  "area": "database",
+  "severity": "warning"
+ },
+ {
+  "name": "GitLab Puma no available pool capacity",
+  "description": "GitLab Puma pool capacity on instance-1 has been at 0 for 5 minutes. All threads are busy.",
+  "service": "GitLab CI",
+  "area": "platform",
+  "severity": "critical"
+ },
+ {
+  "name": "Meilisearch http response time",
+  "description": "Meilisearch p95 HTTP response time is <value> on instance-1",
+  "service": "Meilisearch",
+  "area": "database",
+  "severity": "warning"
+ },
+ {
+  "name": "Solr disk space low",
+  "description": "Solr node base_url-1 has less than 20% usable disk space remaining, risking index corruption if it fills up.",
+  "service": "Solr",
+  "area": "database",
+  "severity": "warning"
+ },
+ {
+  "name": "Nats high routes count",
+  "description": "High number of NATS routes (<value>) for instance-1",
+  "service": "Nats",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "PHP-FPM down",
+  "description": "PHP-FPM instance is down on instance-1",
+  "service": "PHP-FPM",
+  "area": "application",
+  "severity": "critical"
+ },
+ {
+  "name": "Python GC objects uncollectable",
+  "description": "Python has uncollectable objects (<value>), potential memory leak via reference cycles",
+  "service": "Python",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "GitLab Sidekiq high queue latency",
+  "description": "More than 5% of observed GitLab Sidekiq queue waits take longer than 60 seconds (<value>%).",
+  "service": "GitLab CI",
+  "area": "platform",
+  "severity": "warning"
+ },
+ {
+  "name": "Jaeger agent HTTP server errors",
+  "description": "Jaeger agent on instance-1 is experiencing <value>% HTTP server errors.",
+  "service": "Jaeger",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "Nats leaf node connection issue",
+  "description": "No leaf node connections on instance-1",
+  "service": "Nats",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "Spark worker memory exhausted",
+  "description": "Spark worker instance-1 has no free memory (<value>MB free).",
+  "service": "Apache Spark",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "GitLab Gitaly resource exhausted",
+  "description": "Gitaly is returning ResourceExhausted errors, indicating overload (<value>%).",
+  "service": "GitLab CI",
+  "area": "platform",
+  "severity": "critical"
+ },
+ {
+  "name": "APC UPS Battery nearly empty",
+  "description": "Battery is almost empty (< 10% left)",
+  "service": "APC UPS",
+  "area": "infrastructure",
+  "severity": "critical"
+ },
+ {
+  "name": "Ceph OSD reweighted",
+  "description": "Ceph Object Storage Daemon takes too much time to resize.",
+  "service": "Ceph",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "Zookeeper Not Ok",
+  "description": "Zookeeper instance instance-1 is not ok (ruok check failed)",
+  "service": "Zookeeper",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "Solr shard has no leader",
+  "description": "Solr collection collection-1 shard shard-1 has no elected leader and cannot accept writes until a new leader is elected.",
+  "service": "Solr",
+  "area": "database",
+  "severity": "critical"
+ },
+ {
+  "name": "Python GC generation 2 collections high",
+  "description": "Python full GC (generation 2) is running too frequently, indicating memory pressure",
+  "service": "Python",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "vLLM request errors",
+  "description": "<value> of model_name-1 requests on instance-1 finish with an internal error (returned as HTTP 500).",
+  "service": "vLLM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "Spark no alive workers",
+  "description": "No Spark workers are alive. The cluster has no processing capacity.",
+  "service": "Apache Spark",
+  "area": "data-pipeline",
+  "severity": "critical"
+ },
+ {
+  "name": "Ceph PG not scrubbed",
+  "description": "One or more placement groups have missed their scrub interval, which checks metadata integrity and consistency across replicas. Run 'ceph pg scrub <pgid>' to trigger manually.",
+  "service": "Ceph",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "PHP-FPM listen queue saturation",
+  "description": "PHP-FPM listen queue on instance-1 is at <value> of the socket backlog length, new connections may soon be queued or dropped.",
+  "service": "PHP-FPM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "Ceph pool backfill full",
+  "description": "A Ceph pool is approaching its near-full threshold, which will prevent recovery/backfill operations from completing until more capacity is added.",
+  "service": "Ceph",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "Jaeger collector slow span persistence",
+  "description": "Jaeger collector on instance-1 has a p99 span persistence latency of <value>s, indicating the storage backend is slow to accept span writes.",
+  "service": "Jaeger",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "Consul service healthcheck failed",
+  "description": "Service: `service_name-1` Healthcheck: `service_id-1`",
+  "service": "Consul",
+  "area": "platform",
+  "severity": "critical"
+ },
+ {
+  "name": "SMART Wearout Indicator",
+  "description": "Device is wearing out on instance-1 drive device-1",
+  "service": "S.M.A.R.T Device Monitoring",
+  "area": "infrastructure",
+  "severity": "critical"
+ },
+ {
+  "name": "Jaeger sampling update failing",
+  "description": "Jaeger on instance-1 is failing <value>% of sampling policy updates.",
+  "service": "Jaeger",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "OpenTelemetry Collector high memory usage",
+  "description": "OpenTelemetry Collector memory usage is above 90%",
+  "service": "OpenTelemetry Collector",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "LiteLLM request latency p95 high",
+  "description": "LiteLLM request total latency p95 exceeds 10 seconds over 5min. Check downstream LLM provider response-times and proxy queue-depth.",
+  "service": "LiteLLM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "Zookeeper Down",
+  "description": "Zookeeper down on instance instance-1",
+  "service": "Zookeeper",
+  "area": "data-pipeline",
+  "severity": "critical"
+ },
+ {
+  "name": "Velero volume snapshot failed",
+  "description": "Velero failed to snapshot <value> volume(s) for schedule schedule-1 in the last hour. Persistent volume data is missing from the backup.",
+  "service": "Velero",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "HAProxy HTTP slowing down",
+  "description": "HAProxy backend average total time over the last 1024 requests is above 1s on proxy-1 - <value>s",
+  "service": "HaProxy",
+  "area": "network",
+  "severity": "warning"
+ },
+ {
+  "name": "Solr shard has no active replica",
+  "description": "Solr collection collection-1 shard shard-1 has no active replicas, causing a complete read/write outage for that shard.",
+  "service": "Solr",
+  "area": "database",
+  "severity": "critical"
+ },
+ {
+  "name": "Nats high number of subscriptions",
+  "description": "NATS server has more than 1000 active subscriptions",
+  "service": "Nats",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "HAProxy server connection errors",
+  "description": "Too many connection errors to proxy-1 (> 100 req/s). Request throughput may be too high.",
+  "service": "HaProxy",
+  "area": "network",
+  "severity": "critical"
+ },
+ {
+  "name": "Velero restore failed",
+  "description": "A Velero restore failed. Check `velero restore logs` for the cause.",
+  "service": "Velero",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "Python file descriptors exhaustion",
+  "description": "Python process is running out of file descriptors (> 90% used)",
+  "service": "Python",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "Blackbox probe HTTP failure",
+  "description": "HTTP status code is not 200-399",
+  "service": "Blackbox",
+  "area": "network",
+  "severity": "critical"
+ },
+ {
+  "name": "GitLab Sidekiq queue not draining",
+  "description": "GitLab Sidekiq queue name-1 has had a persistent backlog of <value> jobs for 30 minutes, suggesting a stuck or crashed worker class rather than transient load.",
+  "service": "GitLab CI",
+  "area": "platform",
+  "severity": "warning"
+ },
+ {
+  "name": "Apache workers load",
+  "description": "Apache workers in busy state approach the max workers count 80% workers busy on instance-1",
+  "service": "Apache",
+  "area": "network",
+  "severity": "warning"
+ },
+ {
+  "name": "LiteLLM proxy failed requests rate high",
+  "description": "LiteLLM proxy is returning failed responses to clients (>5% error rate over 5min). Investigate downstream LLM provider availability or auth issues.",
+  "service": "LiteLLM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "GitLab CI runner authentication failures",
+  "description": "GitLab CI runners are experiencing authentication failures on instance-1 (<value> failures).",
+  "service": "GitLab CI",
+  "area": "platform",
+  "severity": "warning"
+ },
+ {
+  "name": "GitLab high HTTP error rate",
+  "description": "GitLab is returning more than 5% HTTP 5xx errors.",
+  "service": "GitLab CI",
+  "area": "platform",
+  "severity": "critical"
+ },
+ {
+  "name": "Cluster Autoscaler errors",
+  "description": "<value> Cluster Autoscaler loops failed with type-1 errors in the last 10 minutes.",
+  "service": "Cluster Autoscaler",
+  "area": "platform",
+  "severity": "warning"
+ },
+ {
+  "name": "PHP-FPM flapping",
+  "description": "PHP-FPM on instance-1 changed state <value> times in the last 10 minutes.",
+  "service": "PHP-FPM",
+  "area": "application",
+  "severity": "critical"
+ },
+ {
+  "name": "GitLab CI pipeline failures increasing",
+  "description": "GitLab CI pipeline failures are increasing on instance-1 (<value>/s).",
+  "service": "GitLab CI",
+  "area": "platform",
+  "severity": "warning"
+ },
+ {
+  "name": "Cluster Autoscaler node count near maximum (> 80%)",
+  "description": "The cluster has <value>% of the nodes its node groups allow. Cluster Autoscaler cannot add nodes past the maximum.",
+  "service": "Cluster Autoscaler",
+  "area": "platform",
+  "severity": "warning"
+ },
+ {
+  "name": "NVIDIA DCGM exporter up but no GPU metrics",
+  "description": "instance-1 is scraped successfully but exports no DCGM_FI_DEV_GPU_UTIL_RATIO series. DCGM collection may have stopped while the exporter HTTP endpoint stays healthy.",
+  "service": "NVIDIA GPU",
+  "area": "infrastructure",
+  "severity": "critical"
+ },
+ {
+  "name": "vLLM high abort ratio",
+  "description": "<value> of model_name-1 requests on instance-1 are aborted before completion, usually clients timing out or disconnecting.",
+  "service": "vLLM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "Velero CSI snapshot failed",
+  "description": "Velero failed to take <value> CSI volume snapshot(s) for schedule schedule-1 in the last hour. Check the VolumeSnapshotClass and the CSI driver.",
+  "service": "Velero",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "Velero no recent successful backup",
+  "description": "Schedule schedule-1 has had no successful Velero backup for <value>.",
+  "service": "Velero",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "vLLM requests queueing",
+  "description": "<value> requests are waiting for model_name-1 on instance-1. The engine is saturated.",
+  "service": "vLLM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "Solr update errors",
+  "description": "Solr collection collection-1 has failed updates for replica replica-1 on base_url-1.",
+  "service": "Solr",
+  "area": "database",
+  "severity": "critical"
+ },
+ {
+  "name": "GitLab database connection pool waiting",
+  "description": "GitLab on instance-1 has <value> threads waiting for a database connection.",
+  "service": "GitLab CI",
+  "area": "platform",
+  "severity": "warning"
+ },
+ {
+  "name": "Blackbox probe slow ping",
+  "description": "Blackbox ping took more than 1s",
+  "service": "Blackbox",
+  "area": "network",
+  "severity": "warning"
+ },
+ {
+  "name": "HAProxy frontend security blocked requests (v1)",
+  "description": "HAProxy is blocking requests for security reason",
+  "service": "HaProxy",
+  "area": "network",
+  "severity": "warning"
+ },
+ {
+  "name": "Spark executor high GC time",
+  "description": "Spark executor executor_id-1 in application_name-1 is spending too much time in GC.",
+  "service": "Apache Spark",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "Spark too many waiting apps",
+  "description": "Spark has <value> applications waiting for resources.",
+  "service": "Apache Spark",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "Spark executor all tasks failing",
+  "description": "Spark executor executor_id-1 has only failing tasks (<value> failed, 0 completed).",
+  "service": "Apache Spark",
+  "area": "data-pipeline",
+  "severity": "critical"
+ },
+ {
+  "name": "Apache flapping",
+  "description": "Apache on instance-1 changed state <value> times in the last 10 minutes.",
+  "service": "Apache",
+  "area": "network",
+  "severity": "critical"
+ },
+ {
+  "name": "Nats server flapping",
+  "description": "NATS server server_id-1 on instance-1 changed state <value> times in the last 10 minutes.",
+  "service": "Nats",
+  "area": "data-pipeline",
+  "severity": "critical"
+ },
+ {
+  "name": "Velero repository maintenance failed",
+  "description": "Velero maintenance job for repository repository_name-1 failed. Without maintenance the repository keeps unreferenced data and keeps growing.",
+  "service": "Velero",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "OpenTelemetry Collector exporter failed spans",
+  "description": "OpenTelemetry Collector failing to send <value>/s spans via exporter-1.",
+  "service": "OpenTelemetry Collector",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "Jaeger Cassandra writes failing",
+  "description": "Jaeger on instance-1 is failing <value>% of writes to the Cassandra storage backend, which can lead to permanent span data loss.",
+  "service": "Jaeger",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "SMART media errors",
+  "description": "Disk controller detected media errors on instance-1 drive device-1",
+  "service": "S.M.A.R.T Device Monitoring",
+  "area": "infrastructure",
+  "severity": "critical"
+ },
+ {
+  "name": "Blackbox probe slow HTTP",
+  "description": "HTTP request took more than 1s",
+  "service": "Blackbox",
+  "area": "network",
+  "severity": "warning"
+ },
+ {
+  "name": "Nats high memory usage",
+  "description": "NATS server memory usage is above 200MB for instance-1",
+  "service": "Nats",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "HAProxy high HTTP 5xx error rate server",
+  "description": "Too many HTTP requests with status 5xx (> 5%) on server server-1",
+  "service": "HaProxy",
+  "area": "network",
+  "severity": "critical"
+ },
+ {
+  "name": "PHP-FPM max-children reached",
+  "description": "PHP-FPM reached max children on instance-1 (<value> times in the last 5m)",
+  "service": "PHP-FPM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "Apache response time too high",
+  "description": "Apache average response time on instance-1 is <value>ms over the last 5 minutes.",
+  "service": "Apache",
+  "area": "network",
+  "severity": "warning"
+ },
+ {
+  "name": "Consul agent unhealthy",
+  "description": "A Consul agent is down",
+  "service": "Consul",
+  "area": "platform",
+  "severity": "critical"
+ },
+ {
+  "name": "SMART status",
+  "description": "Device has a SMART status failure on instance-1 drive device-1",
+  "service": "S.M.A.R.T Device Monitoring",
+  "area": "infrastructure",
+  "severity": "critical"
+ },
+ {
+  "name": "eBPF exporter decoder errors",
+  "description": "eBPF exporter is experiencing decoder errors for config config-1. Kernel data is not being correctly transformed into labels. (instance instance-1)",
+  "service": "eBPF",
+  "area": "infrastructure",
+  "severity": "warning"
+ },
+ {
+  "name": "Jaeger agent spans dropped",
+  "description": "Jaeger agent on instance-1 is dropping <value>% of span batches.",
+  "service": "Jaeger",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "OpenTelemetry Collector down",
+  "description": "OpenTelemetry Collector instance instance-1 is down",
+  "service": "OpenTelemetry Collector",
+  "area": "observability",
+  "severity": "critical"
+ },
+ {
+  "name": "Python GC collections high",
+  "description": "Python GC is collecting too many objects (> 10k/s), high allocation pressure",
+  "service": "Python",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "Loki process too many restarts",
+  "description": "A loki process had too many restarts (target instance-1)",
+  "service": "Loki",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "OpenTelemetry Collector exporter failed log records",
+  "description": "OpenTelemetry Collector failing to send <value>/s log records via exporter-1.",
+  "service": "OpenTelemetry Collector",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "Blackbox SSL certificate will expire very soon",
+  "description": "SSL certificate expires in less than 3 days",
+  "service": "Blackbox",
+  "area": "network",
+  "severity": "critical"
+ },
+ {
+  "name": "Solr replication errors",
+  "description": "Solr collection collection-1 has replication errors for replica replica-1 on base_url-1.",
+  "service": "Solr",
+  "area": "database",
+  "severity": "critical"
+ },
+ {
+  "name": "OpenTelemetry Collector exporter enqueue failed log records",
+  "description": "OpenTelemetry Collector exporter exporter-1 is dropping <value>/s log records because its sending queue is full and rejects new items before they can be queued.",
+  "service": "OpenTelemetry Collector",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "Python virtual memory high",
+  "description": "Python process virtual memory is high (> 4GB)",
+  "service": "Python",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "NVIDIA GPU row remapping failed",
+  "description": "GPU gpu-1 (modelName-1) on instance-1 could not remap a faulty memory row: its spare rows are exhausted. Drain the node and replace the GPU.",
+  "service": "NVIDIA GPU",
+  "area": "infrastructure",
+  "severity": "critical"
+ },
+ {
+  "name": "Blackbox SSL certificate will expire soon",
+  "description": "SSL certificate expires in less than 20 days",
+  "service": "Blackbox",
+  "area": "network",
+  "severity": "warning"
+ },
+ {
+  "name": "Elasticsearch relocating shards too long",
+  "description": "Elasticsearch has been relocating shards for 15min",
+  "service": "Elasticsearch",
+  "area": "database",
+  "severity": "warning"
+ },
+ {
+  "name": "Jaeger Cassandra reads failing",
+  "description": "Jaeger on instance-1 is failing <value>% of reads from the Cassandra storage backend, which impacts trace query availability.",
+  "service": "Jaeger",
+  "area": "observability",
+  "severity": "warning"
+ },
+ {
+  "name": "Nats high CPU usage",
+  "description": "NATS server is using more than 80% CPU for the last 5 minutes",
+  "service": "Nats",
+  "area": "data-pipeline",
+  "severity": "warning"
+ },
+ {
+  "name": "SQL Server down",
+  "description": "SQL server instance is down",
+  "service": "SQL Server",
+  "area": "database",
+  "severity": "critical"
+ },
+ {
+  "name": "NVIDIA GPU high temperature",
+  "description": "GPU gpu-1 (modelName-1) on instance-1 is at <value>°C. The GPU slows its clocks down near its slowdown temperature.",
+  "service": "NVIDIA GPU",
+  "area": "infrastructure",
+  "severity": "warning"
+ },
+ {
+  "name": "OpenTelemetry Collector OTLP receiver errors",
+  "description": "OpenTelemetry Collector OTLP receiver is completely failing - all spans are being refused",
+  "service": "OpenTelemetry Collector",
+  "area": "observability",
+  "severity": "critical"
+ },
+ {
+  "name": "Cluster Autoscaler node group unhealthy",
+  "description": "Cluster Autoscaler considers node group node_group-1 unhealthy (too many unready or unregistered nodes) and does not scale it.",
+  "service": "Cluster Autoscaler",
+  "area": "platform",
+  "severity": "warning"
+ },
+ {
+  "name": "Velero backup storage location unavailable",
+  "description": "Velero backup storage location backup_location_name-1 is unavailable. Backups to it fail until Velero can reach the object storage again (credentials, bucket, network).",
+  "service": "Velero",
+  "area": "storage",
+  "severity": "critical"
+ },
+ {
+  "name": "SMART device temperature nearing trip value",
+  "description": "Device temperature at 80% of trip value on instance-1 drive device-1",
+  "service": "S.M.A.R.T Device Monitoring",
+  "area": "infrastructure",
+  "severity": "warning"
+ },
+ {
+  "name": "Velero backup failed",
+  "description": "Velero backup of schedule schedule-1 failed. Check `velero backup logs` for the cause (storage location, plugin or API errors).",
+  "service": "Velero",
+  "area": "storage",
+  "severity": "warning"
+ },
+ {
+  "name": "Elasticsearch High Thread Pool Rejection Ratio",
+  "description": "The thread pool rejection ratio on Elasticsearch node name-1 (pool: type-1) is above 5% (current value: <value>%), meaning the node cannot keep up with incoming requests and is dropping them.",
+  "service": "Elasticsearch",
+  "area": "database",
+  "severity": "warning"
+ },
+ {
+  "name": "OpenEBS LVM volume group missing physical volume",
+  "description": "OpenEBS LVM LocalPV volume group instance-1 is missing <value> underlying physical volume(s), which puts data at risk of loss.",
+  "service": "OpenEBS",
+  "area": "storage",
+  "severity": "critical"
+ },
+ {
+  "name": "Meilisearch index is empty",
+  "description": "Meilisearch index index-1 has zero documents",
+  "service": "Meilisearch",
+  "area": "database",
+  "severity": "warning"
+ },
+ {
+  "name": "vLLM KV cache almost full (> 90%)",
+  "description": "KV cache usage of model_name-1 on instance-1 is <value>. New requests wait in the queue and running ones get preempted.",
+  "service": "vLLM",
+  "area": "application",
+  "severity": "warning"
+ },
+ {
+  "name": "OpenEBS LVM thin pool capacity high",
+  "description": "OpenEBS LVM LocalPV thin pool instance-1 is using more than 90% of its capacity (<value>%). A thin pool can run out of space even when the underlying volume group has free capacity.",
+  "service": "OpenEBS",
+  "area": "storage",
+  "severity": "warning"
+ }
+]
